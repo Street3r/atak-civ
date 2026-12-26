@@ -85,7 +85,7 @@
   <string name="lock_on_self_title">Lukitse omaan sijaintiin</string>
   <string name="orientation_title">Näytön suunta</string>
   <string name="red_x_tool_title">Koordinaatit kartalta</string>
-  <string name="range_and_bearing_title">Etäisyys ja suunta</string>
+  <string name="range_and_bearing_title">Suunta ja etäisyys</string>
   <string name="routes_title">Reitit</string>
   <string name="video_player_title">Videosoitin</string>
   <string name="contact_title">Yhteystieto</string>
@@ -458,8 +458,8 @@
   <string name="preferences_text169">Oletusaika, jonka tilapäinen ilmoitus pysyy ilmoituspalkissa ennen automaattista poistamista.</string>
   <string name="preferences_text170">Kuva-aineistovälilehden nimi</string>
   <string name="preferences_text171">Valitse joko Kuva-aineisto tai Kartat.</string>
-  <string name="preference_rab_show_eta_title">Näytä arvioitu saapumisaika etäisyys ja suunta -nimiöissä</string>
-  <string name="preference_rab_show_eta_summary">Kun valittu, arvioitu saapumisaika (ETA) yritetään laskea etäisyyden ja nykyisen nopeuden perusteella. Jos nopeutta ei voida havaita, sen voi syöttää käsin etäisyys ja suunta -tiedoissa.</string>
+  <string name="preference_rab_show_eta_title">Näytä arvioitu saapumisaika suunta ja etäisyys -nimiöissä</string>
+  <string name="preference_rab_show_eta_summary">Kun valittu, arvioitu saapumisaika (ETA) yritetään laskea etäisyyden ja nykyisen nopeuden perusteella. Jos nopeutta ei voida havaita, sen voi syöttää käsin suunta ja etäisyys -tiedoissa.</string>
   <!--Elevation-->
   <string name="preferences_text174">Korkeuslämpökartan kirkkaus (HSV-mallin V-arvo) prosentteina (0–100)</string>
   <!--Geocoder-->
@@ -642,39 +642,39 @@
   <string name="preferences_text294">Jos karttakohde on ollut näytöllä määritettyä aikaa kauemmin eikä sitä ole kosketettu, sen näytön ulkopuolinen osoitin poistetaan. Tiimin jäsenille näytetään aina osoitin. Nolla poistaa aikarajan käytöstä.</string>
   <string name="preferences_text295">Aseta aikaraja (sekunteina) tai poista käytöstä nollalla</string>
   <!--Routes-->
-  <string name="preferences_text296">Tarkastuspisteiden nimen etuliite</string>
-  <string name="preferences_text297">Arvo, joka lisätään kaikkien automaattisesti luotujen tarkastuspisteiden nimien alkuun.</string>
-  <string name="preferences_text298">Anna tarkastuspisteiden etuliite</string>
+  <string name="preferences_text296">Rastien nimen etuliite</string>
+  <string name="preferences_text297">Arvo, joka lisätään kaikkien automaattisesti luotujen rastien nimien alkuun.</string>
+  <string name="preferences_text298">Anna rastien etuliite</string>
   <string name="preferences_text299">Asettaa uusien reittien liikkumistavan oletuksen</string>
   <string name="preferences_text300">Reitin oletusliikkumistapa</string>
   <string name="preferences_text301">Reittien oletusväri, kun väriä ei ole määritetty</string>
   <string name="preferences_text302">Oletusväri reitille, joka tuodaan muodosta, jossa väriä ei ole määritetty. Ei koske reittimuotoja, joissa väri määritetään tuonnissa.</string>
   <string name="preferences_route_walking">Jalan</string>
-  <string name="preferences_text303">Tarkastuspisteen saapumissäde jalan</string>
+  <string name="preferences_text303">Rastin saapumissäde jalan</string>
   <string name="preferences_route_walking_off_route_bubble_title">Reitiltä poikkeamisen säde jalan</string>
-  <string name="preferences_text304">Kun olet tätä lähempänä tarkastuspistettä, sinun katsotaan olevan tarkastuspisteessä navigoinnin aikana.</string>
+  <string name="preferences_text304">Kun olet tätä lähempänä rastia, sinun katsotaan olevan rastilla navigoinnin aikana.</string>
   <string name="preferences_text305">Anna säde metreinä</string>
   <string name="preferences_route_driving">Ajoneuvolla</string>
-  <string name="preferences_text306">Tarkastuspisteen saapumissäde ajoneuvolla</string>
+  <string name="preferences_text306">Rastin saapumissäde ajoneuvolla</string>
   <string name="preferences_route_driving_off_route_bubble_title">Reitiltä poikkeamisen säde ajoneuvolla</string>
-  <string name="preferences_text307">Kun olet tätä lähempänä tarkastuspistettä, sinun katsotaan olevan tarkastuspisteessä navigoinnin aikana.</string>
+  <string name="preferences_text307">Kun olet tätä lähempänä rastia, sinun katsotaan olevan rastilla navigoinnin aikana.</string>
   <string name="preferences_text308">Anna säde metreinä</string>
   <string name="preferences_route_flying">Lentäen</string>
-  <string name="preferences_text309">Tarkastuspisteen saapumissäde lentäen</string>
+  <string name="preferences_text309">Rastin saapumissäde lentäen</string>
   <string name="preferences_route_flying_off_route_bubble_title">Reitiltä poikkeamisen säde lentäen</string>
-  <string name="preferences_text310">Kun olet tätä lähempänä tarkastuspistettä, sinun katsotaan olevan tarkastuspisteessä navigoinnin aikana.</string>
+  <string name="preferences_text310">Kun olet tätä lähempänä rastia, sinun katsotaan olevan rastilla navigoinnin aikana.</string>
   <string name="preferences_text311">Anna säde metreinä</string>
   <string name="preference_doghouse_north_ref_title">Näytä °M-yksikkö tietoruudussa</string>
   <string name="preference_doghouse_north_ref_desc">Näytä pohjoisen viitesuunnan yksikkö (°M) tietoruutujen suuntalukemissa. Poista valinta piilottaaksesi yksiköt.</string>
   <string name="preferences_route_swimming">Uiden</string>
-  <string name="preferences_text312">Tarkastuspisteen saapumissäde uiden</string>
+  <string name="preferences_text312">Rastin saapumissäde uiden</string>
   <string name="preferences_route_swimming_off_route_bubble_title">Reitiltä poikkeamisen säde uiden</string>
-  <string name="preferences_text313">Kun olet tätä lähempänä tarkastuspistettä, sinun katsotaan olevan tarkastuspisteessä navigoinnin aikana.</string>
+  <string name="preferences_text313">Kun olet tätä lähempänä rastia, sinun katsotaan olevan rastilla navigoinnin aikana.</string>
   <string name="preferences_text314">Anna säde metreinä</string>
   <string name="preferences_route_watercraft">Vesikulkuneuvolla</string>
-  <string name="preferences_text315">Tarkastuspisteen saapumissäde vesikulkuneuvolla</string>
+  <string name="preferences_text315">Rastin saapumissäde vesikulkuneuvolla</string>
   <string name="preferences_route_watercraft_off_route_bubble_title">Reitiltä poikkeamisen säde vesikulkuneuvolla</string>
-  <string name="preferences_text316">Kun olet tätä lähempänä tarkastuspistettä, sinun katsotaan olevan tarkastuspisteessä navigoinnin aikana.</string>
+  <string name="preferences_text316">Kun olet tätä lähempänä rastia, sinun katsotaan olevan rastilla navigoinnin aikana.</string>
   <string name="preferences_text317">Anna säde metreinä</string>
   <string name="preferences_route_off_route_bubble">Kun olet tätä kauempana, sinun katsotaan poikenneen reitiltä navigoinnin aikana.</string>
   <string name="open_route_around">Avaa kierrettävien alueiden hallinta</string>
@@ -683,16 +683,16 @@
   <string name="preferences_text319">Interpoloi korkeusprofiilin korkeudet läheisistä reittipisteistä. Poista käytöstä käyttääksesi DTED-korkeuksia.</string>
   <string name="preferences_text320">Keskitä kartta korkeusprofiilin osoittimeen</string>
   <string name="preferences_text321">Kohdista kartta korkeusprofiilin osoitinmerkkiin (sininen piste).</string>
-  <string name="preferences_text322">Tarkastuspisteet GPX-tuonnissa</string>
-  <string name="preferences_text323">Luo tarkastuspiste jokaisesta nimetystä GPX-reittipisteestä. Poista käytöstä, jos haluat luoda tarkastuspisteet vain reitin GPX-tarkastuspisteistä.</string>
+  <string name="preferences_text322">Rastit GPX-tuonnissa</string>
+  <string name="preferences_text323">Luo rasti jokaisesta nimetystä GPX-reittipisteestä. Poista käytöstä, jos haluat luoda rastit vain reitin GPX-rasteista.</string>
   <string name="preferences_text324">Ohita korkeustiedot</string>
   <string name="preferences_text325">Kun valittu, viety reitti ei sisällä korkeustietoja, ja käyttäjän on annettava omat korkeustietonsa, joiden tarkkuus voi olla parempi tai huonompi. Kun ei valittu, reitin sisältämät korkeustiedot kirjoitetaan tiedostoon.</string>
-  <string name="preferences_text326">Tarkastuspisteiden KML-vientitapa</string>
-  <string name="preferences_text327">Vie tarkastuspisteet KML-pisteinä, viivana tai molempina</string>
+  <string name="preferences_text326">Rastien KML-vientitapa</string>
+  <string name="preferences_text327">Vie rastit KML-pisteinä, viivana tai molempina</string>
   <string name="preference_use_voice_cues">Navigoinnin puheopasteet</string>
   <string name="preference_use_voice_cues_summary">Lue navigointiopasteet ääneen tekstistä puheeksi -toiminnolla.</string>
-  <string name="preference_way_point_auto_skip">Siirry automaattisesti seuraavaan tarkastuspisteeseen</string>
-  <string name="preference_way_point_auto_skip_summary">Jos tarkastuspiste ohitetaan, siirry automaattisesti seuraavaan lähimpään tulevaan tarkastuspisteeseen</string>
+  <string name="preference_way_point_auto_skip">Siirry automaattisesti seuraavalle rastille</string>
+  <string name="preference_way_point_auto_skip_summary">Jos rasti ohitetaan, siirry automaattisesti seuraavalle lähimmälle tulevalle rastille</string>
   <string name="builtin">Sisäänrakennettu</string>
   <!--Self Marker-->
   <string name="preferences_text328">Aseta sijaintimerkillesi oma koko.</string>
@@ -732,7 +732,7 @@
   <string name="preferences_text345">Näytä korkeus maanpinnasta (AGL)</string>
   <string name="preferences_text346">Näytä korkeudet suhteessa maanpintaan (vaatii DTED-aineiston).</string>
   <string name="preferences_text347">Nopeuden yksiköt</string>
-  <string name="preferences_text348">Etäisyys ja suunta -viivan etäisyysmuoto</string>
+  <string name="preferences_text348">Suunta ja etäisyys -viivan etäisyysmuoto</string>
   <string name="preferences_text349">Valitse, näytetäänkö vinoetäisyys (huomioi korkeuserot) vai maanpinnan mukainen etäisyys</string>
   <string name="preferences_text350">Suunnan yksiköt</string>
   <string name="preferences_text351">Etäisyyden yksiköt</string>
@@ -750,8 +750,8 @@
   <string name="preferences_text362">Oletustoiminto, kun omia koordinaattitietoja napautetaan.</string>
   <string name="preferences_text363">Salli koordinaattinäytön suurentaminen</string>
   <string name="preferences_text364">Sallii koordinaattinäytön (vanha) suurentamisen pitkällä painalluksella oman koordinaatin widgetissä.</string>
-  <string name="preferences_rab_color">Etäisyys ja suunta -kohteiden oletusväri</string>
-  <string name="preferences_rab_color_desc">Etäisyys ja suunta -kohteiden oletusväri.</string>
+  <string name="preferences_rab_color">Suunta ja etäisyys -kohteiden oletusväri</string>
+  <string name="preferences_rab_color_desc">Suunta ja etäisyys -kohteiden oletusväri.</string>
   <!--Support-->
   <string name="preferences_text372">Palauta vihjeet</string>
   <string name="preferences_text3721">TAK-laitemääritys</string>
@@ -863,9 +863,9 @@
   <!-- Sub Menu Button tool tips -->
   <!--R&B-->
   <string name="bloodhound_tip">Kohteen seuranta -työkalu</string>
-  <string name="dynamic_rb_tip">Dynaaminen etäisyys ja suunta -viiva</string>
-  <string name="rb_circle_tip">Etäisyys ja suunta -ympyrä</string>
-  <string name="rb_line_tip">Etäisyys ja suunta -viiva</string>
+  <string name="dynamic_rb_tip">Dynaaminen suunta ja etäisyys -viiva</string>
+  <string name="rb_circle_tip">Suunta ja etäisyys -ympyrä</string>
+  <string name="rb_line_tip">Suunta ja etäisyys -viiva</string>
   <!--Drawing Tools-->
   <string name="circle_tip">Piirrä ympyrä</string>
   <string name="rectangle_tip">Piirrä suorakulmio</string>
@@ -878,13 +878,13 @@
   <string name="rb_dynamic_second_prompt">Päätepisteitä voi vetää.</string>
   <string name="rb_prompt">Napauta pistettä, josta mitataan. Paina karttakohdetta pitkään\nmitataksesi omasta sijainnistasi siihen pisteeseen.</string>
   <string name="rb_prompt2">Siirrä ankkuripistettä napauttamalla mitä tahansa kohtaa.</string>
-  <string name="rb_prompt3">Napauta pistettä, johon etäisyys ja suunta mitataan</string>
+  <string name="rb_prompt3">Napauta pistettä, johon suunta ja etäisyys mitataan</string>
   <string name="rb_measure_prompt">Napauta pistettä, johon mitataan.</string>
   <string name="rbcircle_center_prompt">Napauta haluamaasi keskipistettä.</string>
   <string name="rb_bullseye">Sijoita Bullseye-keskipiste napauttamalla karttaa.\nSyötä koordinaatit käsin pitkällä painalluksella.</string>
   <string name="rb_bullseye_edge">Napauta Bullseyen ulkoreunaa.</string>
   <!--Routes-->
-  <string name="routes_prompt">Lisää sijainti reittiin napauttamalla.\nLuo tarkastuspiste pitkällä painalluksella.</string>
+  <string name="routes_prompt">Lisää sijainti reittiin napauttamalla.\nLuo rasti pitkällä painalluksella.</string>
   <string name="routes_prompt_2">Reitin luonti</string>
   <string name="routes_edit_prompt">Siirrä reitin osaa painamalla sitä pitkään. Jatka reittiä painamalla pitkään reitin ulkopuolella.</string>
   <string name="route_zoom_in_prompt">Lähennä muokataksesi kärkipisteitä.</string>
@@ -960,7 +960,7 @@
   <string name="circle_tap_new_route">Lisää reittiin uusi tai olemassa oleva piste napauttamalla.</string>
   <string name="route_edit">Siirrä reitin osaa vetämällä.\nJatka reittiä napauttamalla sen ulkopuolella.\nLisää piste painamalla viivaa pitkään.</string>
   <string name="insert_point_route">Lisää reittiin uusi tai olemassa oleva piste napauttamalla.</string>
-  <string name="insert_wp_route">Tarkastuspistettä ei voitu lisätä valittuun reittiin.</string>
+  <string name="insert_wp_route">Rastia ei voitu lisätä valittuun reittiin.</string>
   <string name="tele_delete_warn">Kaikkien poistaminen</string>
   <string name="del_all_tele_confirm">Haluatko varmasti poistaa kaikki vapaan käden piirrokset?</string>
   <string name="confirm_btn">Vahvista</string>
@@ -1166,8 +1166,8 @@
   <string name="remarks_medline">Huomautukset</string>
   <!-- Dropdown Text -->
   <!--R&B-->
-  <string name="rb_color_dialog">Valitse etäisyys ja suunta -kohteen väri:</string>
-  <string name="rb_editor_title">Etäisyys ja suunta -muokkain</string>
+  <string name="rb_color_dialog">Valitse suunta ja etäisyys -kohteen väri:</string>
+  <string name="rb_editor_title">Suunta ja etäisyys -muokkain</string>
   <string name="rb_editor_move">Siirrä pistettä</string>
   <string name="rb_coord_title">"Anna koordinaatti: "</string>
   <string name="rb_coord_title_readonly">"Muunna koordinaatti: "</string>
@@ -1209,7 +1209,7 @@
   <string name="bloodhound_text25">Aseta seurantaviivan keskimmäisen säteen väri.</string>
   <string name="bloodhound_text26">Aseta seurantaviivan sisemmän säteen väri.</string>
   <!--Routes-->
-  <string name="routes_text1">Lisää seuraava tarkastuspiste</string>
+  <string name="routes_text1">Lisää seuraava rasti</string>
   <string name="routes_text2">"Suhteellisen pisteen on oltava välillä 1–"</string>
   <string name="routes_text3">"Poista reitti: "</string>
   <string name="routes_text4">Nykyinen sijainti ei ole käytettävissä. Navigointi lopetetaan</string>
@@ -1237,8 +1237,8 @@
   <string name="routes_text26">Korkeus</string>
   <string name="routes_text27">Uutta reittiä ei voitu luoda, koska edellisen reitin luonti oli vielä kesken.</string>
   <string name="routes_text28">Navigoitavaa reittiä ei enää ole. Navigointi päättyi.</string>
-  <string name="routes_text29">Viimeinen tarkastuspiste saavutettu. Navigointi päättyi</string>
-  <string name="routes_text30">Tarkastuspiste saavutettu!</string>
+  <string name="routes_text29">Viimeinen rasti saavutettu. Navigointi päättyi</string>
+  <string name="routes_text30">Rasti saavutettu!</string>
   <string name="routes_text31">Säädä reittiasetuksia</string>
   <string name="routes_text32">Reitti päivitetty</string>
   <string name="routes_text33">Ajoneuvo</string>
@@ -1255,7 +1255,7 @@
   <string name="invalid_coord">Virheellinen koordinaatti</string>
   <string name="route_remove_waypoint">Poista %s</string>
   <string name="route_remove_vertices">Poista osuus pisteiden %1$s ja %2$s väliltä</string>
-  <string name="route_cannot_remove_waypoint">Tarkastuspistettä ei voi poistaa: %s</string>
+  <string name="route_cannot_remove_waypoint">Rastia ei voi poistaa: %s</string>
   <string name="route_cannot_find_point">Reitin pistettä ei löytynyt</string>
   <string name="unknown_address">Tuntematon osoite</string>
   <string name="next_cp">"Seuraava:"</string>
@@ -1289,7 +1289,7 @@
   <string name="route_select_details">Valitse reitin tiedot</string>
   <string name="route_reverse">Käännä reitti</string>
   <string name="route_reverse_msg">Reitistä ”%s” luodaan käänteinen kopio. Jatketaanko?</string>
-  <string name="route_reverse_include_cp">Navigoi olemassa olevien tarkastuspisteiden kautta</string>
+  <string name="route_reverse_include_cp">Navigoi olemassa olevien rastien kautta</string>
   <string name="route_already_exists">Reitti on jo olemassa</string>
   <string name="route_reverse_already_exists">Käänteinen reitti on jo olemassa. Korvataanko?</string>
   <string name="route_reverse_no_network">Verkkoyhteyttä ei ole reititystä varten.</string>
@@ -1314,7 +1314,7 @@
   <string name="point_dropper_hint3">Sijainnin syöttötyökalun vihjeet</string>
   <string name="point_dropper_hint4">Tiesitkö, että voit vaihtaa kuvakesarjaa myös pyyhkäisemällä kuvakepalettia?</string>
   <string name="point_dropper_pallet_dialog">Valitse kuvakepaletti</string>
-  <string name="point_dropper_text1">Anna etäisyys ja suunta:</string>
+  <string name="point_dropper_text1">Anna suunta ja etäisyys:</string>
   <string name="point_dropper_text3">Omasta sijainnista</string>
   <string name="point_dropper_text4">"EI GPS-TIETOJA\n"</string>
   <string name="point_dropper_text5">Mitat (PLK)</string>
@@ -1436,7 +1436,7 @@
   <string name="initial_point">IP-piste</string>
   <string name="contact_point">Yhteydenottopiste</string>
   <string name="observer_point">Tähystyspaikka</string>
-  <string name="waypoint">Tarkastuspiste</string>
+  <string name="waypoint">Rasti</string>
   <string name="not_recognized">Ei tunnistettu</string>
   <string name="undefined">Määrittämätön!</string>
   <string name="name_lower">nimi</string>
@@ -1548,7 +1548,7 @@
   <string name="goto_entry_title">Napakoordinaattien syöttö</string>
   <string name="goto_entry_text1">Sijoita piste</string>
   <string name="goto_entry_text2">Molemmat</string>
-  <string name="goto_entry_text3">Luo etäisyys ja suunta -viiva</string>
+  <string name="goto_entry_text3">Luo suunta ja etäisyys -viiva</string>
   <string name="relative_to">Suhteessa kohteeseen</string>
   <string name="bearing">Suunta</string>
   <string name="range">Etäisyys</string>
@@ -2030,7 +2030,7 @@
   <string name="label_required">Nimi on pakollinen</string>
   <string name="label_may_not_be_reused">Nimeä ”Oletus” ei voi käyttää uudelleen</string>
   <string name="failed_to_add">"Lisäys epäonnistui: "</string>
-  <string name="rb_circle_prefix">Etäisyys ja suunta -ympyrä\u0020</string>
+  <string name="rb_circle_prefix">Suunta ja etäisyys -ympyrä\u0020</string>
   <string name="address_lookup_error">Osoitehaussa tapahtui virhe</string>
   <string name="address_not_found">Osoitetta ei löytynyt</string>
   <string name="sync_now">Synkronoi nyt</string>
@@ -2883,8 +2883,8 @@
   <string name="watercraft">Vesikulkuneuvolla</string>
   <string name="primary">Pääreitti</string>
   <string name="secondary">Varareitti</string>
-  <string name="ascending_cp">Tarkastuspisteet nousevassa järjestyksessä</string>
-  <string name="descending_cp">Tarkastuspisteet laskevassa järjestyksessä</string>
+  <string name="ascending_cp">Rastit nousevassa järjestyksessä</string>
+  <string name="descending_cp">Rastit laskevassa järjestyksessä</string>
   <string name="export_items">Vie kohteet</string>
   <string name="delete_items">Poista kohteet</string>
   <string name="select_file">Valitse tiedosto</string>
@@ -3184,7 +3184,7 @@
   <string name="wave_relay_callsign_summary">Käytä simuloinnissa WR-radion kutsutunnusta, jos saatavilla.</string>
   <string name="wave_relay_gps">Verkon välittämä GPS (Wave Relay ym.)</string>
   <string name="wave_relay_mocking">Valitse GPS-tietojen lähde. Oletuksena käytetään ulkoista GPS-tietoa, jos sitä on saatavilla, ja muuten sisäistä GPS:ää.</string>
-  <string name="app_desc">Liikkuvat kartat ja tilannetietoisuus Android-käyttöjärjestelmään</string>
+  <string name="app_desc">Liikkuvat kartat ja tilanneymmärrys Android-käyttöjärjestelmään</string>
   <string name="jm_show_assocation">Näytä perinteinen yhdysviiva oman merkin ja halutun osumakohdan välillä.</string>
   <string name="faux_nav_bar_text">Uusissa Samsung-laitteissa navigointipalkki (takaisin, koti, viimeisimmät) piiloutuu, kun sitä ei käytetä. Kun navigointipalkin piilotus poistetaan käytöstä, palkki on kirkkaan valkoinen. Tämä toiminto luo korvaavan navigointipalkin, joka pysyy näytöllä eikä ole kirkkaan valkoinen. Haluatko ottaa korvaavan navigointipalkin käyttöön?</string>
   <string name="pref_curved_display">Sovita kaarevaan näyttöön</string>
@@ -3240,7 +3240,7 @@
   <string name="actionbar_orientation">Näytön suunta</string>
   <string name="actionbar_redxtool">Koordinaatit kartalta</string>
   <string name="actionbar_bloodhoundtool">Kohteen seuranta</string>
-  <string name="actionbar_rangeandbearing">Etäisyys ja suunta</string>
+  <string name="actionbar_rangeandbearing">Suunta ja etäisyys</string>
   <string name="actionbar_routes">Reitit</string>
   <string name="actionbar_videoplayer">Video</string>
   <string name="actionbar_contacts">Yhteystiedot</string>
@@ -3278,8 +3278,8 @@
   <string name="hide_my_position_summary">Muut voivat lähettää sinulle chat-viestejä ja kohteita tietämättä nykyistä sijaintiasi. Jos lähetät hätähälytyksen, se sisältää nykyisen sijaintisi.</string>
   <string name="tradition_nav_mode">Perinteinen navigointitila</string>
   <string name="traditional_nav_mode_summary">Reittiä navigoitaessa oma kuvake on joko näytön keskellä pysähdyksissä tai näytön alareunassa, jolloin kartta on kulkusuunta ylös -tilassa.</string>
-  <string name="vibrate_arrival">Värinä tarkastuspisteeseen saavuttaessa</string>
-  <string name="vibrate_arrival_summary">Reittiä navigoitaessa laite värisee, kun saavut reitin tarkastuspisteeseen.</string>
+  <string name="vibrate_arrival">Värinä rastille saapuessa</string>
+  <string name="vibrate_arrival_summary">Reittiä navigoitaessa laite värisee, kun saavut reitin rastille.</string>
   <string name="documentation">Ohjeet</string>
   <string name="domain_preferences">Toimintaympäristön asetukset</string>
   <string name="domain_preferences_set">Aseta toimintaympäristö</string>
@@ -3898,7 +3898,7 @@
   <string name="stream_elevation_title">Suoratoista korkeustiedot</string>
   <string name="stream_elevation_summary">Suoratoista puuttuvat korkeustiedot sen sijaan, että ladattaisiin koko maailma.</string>
   <string name="expand_danger_close_title">Laajennettu danger close -haku</string>
-  <string name="expand_danger_close_summary">Huomioi myös puolueettomat ja tuntemattomat, kun danger close -tilannetta arvioidaan.</string>
+  <string name="expand_danger_close_summary">Huomioi myös neutraalit ja tuntemattomat, kun danger close -tilannetta arvioidaan.</string>
   <string name="additional_lrf_title">Muiden kuin Bluetooth-laseretäisyysmittarien tuki</string>
   <string name="additional_lrf_summary">Ota käyttöön tuki laseretäisyysmittareille, joita ei ole liitetty Bluetoothilla. Näin on esimerkiksi Serial Monitorin hallinnoimien laseretäisyysmittarien kohdalla</string>
   <string name="urn_title">Yksikön viitenumero (URN)</string>
@@ -3978,7 +3978,7 @@
   <string name="rapid_mgrs_entry_mode_sum">Käytä MGRS-optimoitua koordinaattien syöttöä, kun lisäät merkin Merkin lisäys -työkalulla painamalla pitkään.</string>
   <string name="legacy_toolbar_mode">Vanha SPI-työkalupalkkitila</string>
   <string name="legacy_toolbar_mode_civ">Vanha DP-työkalupalkkitila</string>
-  <string name="summary_legacy_toolbar_mode">Näyttää vanhan työkalupalkin, jossa on ylimääräinen etäisyys ja suunta -työkalu.</string>
+  <string name="summary_legacy_toolbar_mode">Näyttää vanhan työkalupalkin, jossa on ylimääräinen suunta ja etäisyys -työkalu.</string>
   <string name="importmgr_no_logs">Ei vietäviä lokeja</string>
   <string name="system_plugin_detected">Järjestelmälaajennuksen asennus havaittu</string>
   <string name="system_plugin_detected_message">Puhelimeen lisättiin juuri järjestelmälaajennus. Sulje ATAK ja käynnistä se uudelleen, jotta voit hyödyntää uutta toimintoa täysin.</string>
@@ -3987,7 +3987,7 @@
   <string name="force_extra_icons_landscape">Pakota lisäkuvakkeet vaakasuunnassa</string>
   <string name="force_extra_icons_landscape_summary">Jos laitetta käytetään pääasiassa vaakasuunnassa, näytä lisää työkalupaikkoja vanhan toiminnan mukaisesti.</string>
   <string name="sfg____________">Oma</string>
-  <string name="sng____________">Puolueeton</string>
+  <string name="sng____________">Neutraali</string>
   <string name="sug____________">Tuntematon</string>
   <string name="shg____________">Vihollinen</string>
   <string name="s_ap___________">Ilma</string>
@@ -4906,7 +4906,7 @@
   <string name="terrain_elevation_self_marker_title">Käytä korkeusmallia GPS-korkeuden sijaan</string>
   <string name="terrain_elevation_self_marker_summary">Hylkää GPS:n antaman korkeustiedon ja käyttää sen sijaan digitaalista korkeusmallia (DTED)</string>
   <string name="report_takv_title">Ilmoita TAK-versionumero SA-viestissä</string>
-  <string name="report_takv_summary">Liittää TAK-version SA-viestiin tilannetietoisuuden tueksi</string>
+  <string name="report_takv_summary">Liittää TAK-version SA-viestiin tilanneymmärryksen tueksi</string>
   <string name="disable_autolink_url_title">Estä karttakohteiden linkkien avaaminen</string>
   <string name="disable_autolink_url_summary">Avattuun karttakohteeseen voi liittyä URL-osoitteita. Tämä estää niiden avaamisen ulkoiseen selaimeen napauttamalla.</string>
   <string name="tilt_rotation_autoclose_title">Kallistus- ja kiertovalikko sulkeutuu automaattisesti</string>
@@ -5554,7 +5554,7 @@
   <string name="perm_text_a">Salli ATAKin ottaa kuvia ja tallentaa videota</string>
   <string name="perm_rationale_a">Tarvitaan pikakuvatoimintoon</string>
   <string name="perm_text_b">Salli ATAKin käyttää laitteen sijaintia (tarkka)</string>
-  <string name="perm_rationale_b">Sovellus on liikkuva kartta, joka tukee tilannetietoisuutta laitteen GPS:n antaman sijaintisi perusteella. Ensivasteen ja muiden käyttäjien työnkuluissa käytetään tarkkaa sijaintia.</string>
+  <string name="perm_rationale_b">Sovellus on liikkuva kartta, joka tukee tilanneymmärrystä laitteen GPS:n antaman sijaintisi perusteella. Ensivasteen ja muiden käyttäjien työnkuluissa käytetään tarkkaa sijaintia.</string>
   <string name="perm_text_c">Salli ATAKin tallentaa ääntä</string>
   <string name="perm_rationale_c">Laajennukset käyttävät äänen tallennusta esimerkiksi puhepainiketoimintoon (push to talk) ja äänenkäsittelyyn, kuten puheen muuntamiseen tekstiksi.</string>
   <string name="perm_text_d">Salli ATAKin löytää lähellä olevat laitteet, muodostaa niihin yhteys ja määrittää niiden suhteellinen sijainti</string>

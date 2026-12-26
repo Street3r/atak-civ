@@ -52,7 +52,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 
 | English | Suomi | Source / note |
 |---|---|---|
-| Range & Bearing (R&B) | Etäisyys ja suunta | – (follows the tool name). PV reports give the order *suunta ja etäisyys* (SKK 2026); *open* |
+| Range & Bearing (R&B) | Suunta ja etäisyys | SKK 2026 (PV reports give the order *suunta ja etäisyys*). Owner decision 2026-12-10 |
 | Bearing | Suunta | TO 10 |
 | Magnetic bearing | Kompassisuunta | TO 10 |
 | Heading (movement) | Kulkusuunta; *Track Up* = kulkusuunta ylös | TO 10 |
@@ -86,7 +86,8 @@ Rows marked *open* are waiting for a decision by the project owner.
 | Bullseye direction: From Center / To Center | Keskeltä / Keskelle | *Keskuksesta / Keskukseen* does not fit the button |
 | Waypoint | Reittipiste | TO 10.4 |
 | Navigation cue (route) | Opaste; voice cues = *puheopasteet* | – |
-| Checkpoint (route) | Tarkastuspiste | – . *Open.* PV route planning uses *rasti* (TO 2013 and SelvKK 2024: "Jaa reitti rasteiksi noin kilometrin välein"). PV's *tarkastuspiste* / *tarkastuspaikka* is a manned control point (SML, TAKK 2025). *Reittipiste* is taken by *Waypoint* |
+| Checkpoint (route) | Rasti | TO 2013 and SelvKK 2024 (route planning: "Jaa reitti rasteiksi noin kilometrin välein"). Owner decision 2026-12-10. PV's *tarkastuspiste* / *tarkastuspaikka* is a manned control point (SML, TAKK 2025). *Reittipiste* is taken by *Waypoint* |
+| Checkpoint (MIL-STD-2525 control measure symbol) | Tarkastuspiste | SML. The symbol keeps *tarkastuspiste*; only route checkpoints use *rasti* (owner decisions 2026-12-10 and 2026-12-19) |
 | Route; infil / exfil (route direction) | Reitti; meno / paluu | PV *meno- ja paluureitti*. In ATAK infil/exfil is a generic label and every new route defaults to Infil, so *soluttautuminen* (a covert manoeuvre) is not used. *Irtautuminen* stays for Withdraw and the 9-line Egress |
 | Route type: primary / secondary / tertiary | Pääreitti / varareitti / 2. varareitti | PV *pää- ja varareitti*. Full words, because the labels also stand alone in the route-type list |
 | Resection (tool) | Oman paikan määritys; the classic method is *taaksepäinleikkaus* | SKK 2026 (*oman paikan määrittäminen*); MTK covers only forward intersection |
@@ -99,7 +100,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 | ETA | Arvioitu saapumisaika (ETA); *ETA* in short labels | – |
 | GPS / GNSS | GPS; GNSS where the English says GNSS (satelliittipaikannus in running text) | TO 10.4, SKK 5.4.4 / 4.4.4 (*GPS-paikannuslaite*) |
 | Laser range finder (LRF) | Laseretäisyysmittari (LRF) | SKK 5.4.4 / 4.4.4 |
-| Situational awareness (SA) | Tilannetietoisuus; SA message = SA-viesti | SKK 5.10.1 / 4.10.1 |
+| Situational awareness (SA) | Tilanneymmärrys; SA message = SA-viesti | AJP (national additions, 5/5 occurrences: p. 39, 111, 130, 147, 163), JKK 2.6. SKK 5.10.1 / 4.10.1 uses *tilannetietoisuus*; *tilanneymmärrys* chosen by owner decision 2026-12-10 |
 | Common operational picture | Tilannekuva | JKK 2.6 |
 
 **Note on mils.** ATAK uses the NATO circle of 6400 mils (`ConversionFactors`, `LRFReader`), so the unit is always labelled *Piirut (6400)*.
@@ -117,7 +118,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 | Tactical symbol / graphic | Taktinen merkki / taktinen kuvio | SML I |
 | Frame / icon / fill / modifier (amplifier) | Kehys / kuvake / täyteväri / lisämerkintä | SML I kohta 7 |
 | Affiliation (standard identity) | Tunnistetieto | SML I |
-| Friendly / Hostile / Neutral / Unknown | Oma / vihollinen / puolueeton / tuntematon | SML I gives both forms, *neutraali, puolueeton* (abbreviation *neu*). *Open:* NS 2025 (5212) defines *neutral* in the identification sense, recommends *neutraali* and rejects *puolueeton* |
+| Friendly / Hostile / Neutral / Unknown | Oma / vihollinen / neutraali / tuntematon | NS 2025 (5212) defines *neutral* in the identification sense, recommends *neutraali* and rejects *puolueeton*; SML I gives both forms (abbreviation *neu*). Owner decision 2026-12-10 |
 | Assumed friend / suspect / pending | Oletettu oma / epäilty / odottaa tunnistusta | – |
 | Adversary / Enemy | Vastustaja / vihollinen | NS |
 | Exercise / Simulation / Reality (symbol context) | Harjoitus / simulaatio / todellinen | NS (*exercise*) |
@@ -154,7 +155,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 | Boundary | Raja, väliraja | SML I |
 | Zone of responsibility (ZOR) | Vastuuvyöhyke (ZOR) | – (*vastuualue* is kept for AOR) |
 | Sector of fire / maximum range / range fan | Ampumasektori / suurin ampumaetäisyys / kantamasektori | SML I kohta 32; range fan: – |
-| Firing position / firing point | Tuliasema / ampumapaikka | SML I kohta 31; firing point: *open* |
+| Firing position / firing point | Tuliasema / ampumapaikka | SML I kohta 31 (firing position). No PV source found for *firing point*; *ampumapaikka* kept by owner decision 2026-12-10 |
 | Main / supporting attack | Päähyökkäys / tukihyökkäys | SML I |
 | Axis of advance | Hyökkäyksen suuntautuminen; aviation = ilmahyökkäyksen suuntautuminen | SML I 4 e kohta 42 (open arrow) |
 | Direction of attack | Tarkka hyökkäysreitti | SML I 4 e kohta 42: the line arrow, usually for a battalion or smaller unit. This keeps *hyökkäyssuunta* for the FAH |
@@ -200,7 +201,8 @@ Rows marked *open* are waiting for a decision by the project owner.
 | UAV / UAS / drone | Lennokki / miehittämätön ilma-alus (UAS); reconnaissance UAV = tiedustelulennokki; *drooni* is an accepted synonym | SKK 2026 appendix, SML II E 5 c, TKO, RA |
 | Minehunter / minelayer | Miinanetsijä / miinoittaja | MSK |
 | Track (sensor track) | Raita (koeraita, alustava raita, käsin luotu raita) | – |
-| Airspace control (areas, lines, points) | Ilmatilan valvonta-alueet / -linjat / -pisteet | – . *Open:* *valvonta* collides with *ilmavalvonta* (air surveillance); RA uses *ilmatilanhallinta* |
+| Airspace control (areas, lines, points) | Ilmatilan hallinta-alueet / -linjat / -pisteet | RA (*ilmatilanhallinta*); *valvonta* would collide with *ilmavalvonta* (air surveillance). Owner decision 2026-12-10 |
+| Maritime control (areas, lines, points) | Merialueen hallinta-alueet / -linjat / -pisteet | – . Same pattern as airspace control above (no source). Owner decision 2026-12-19 |
 | Airspace coordination area (ACA) | Ilmatilan yhteensovitusalue (ACA) | – (JKK: *yhteensovittaminen*) |
 | Missile engagement zone (MEZ) | Ilmatorjuntaohjusten torjuntavyöhyke (MEZ) | – |
 | Surface combat air patrol (SUCAP) | Pintatorjunnan taistelupartio (SUCAP) | – |
@@ -244,7 +246,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 | Range finder | Etäisyysmittari | TO |
 | Known point | Kiintopiste | TO |
 | Reference point | Viitepiste | – |
-| Target reference point (TRP) | Maalin viitepiste (TRP) | – . *Open:* JJR and SKK 2026 use *maalipiste* |
+| Target reference point (TRP) | Maalipiste (TRP) | JJR, SKK 2026. Owner decision 2026-12-10 |
 | Air warning / air raid alert | Ilmavaroitus / ilmahälytys | TO, JJR 4.1.5, SKK 5.9.8 / 4.9.9 |
 | Air surveillance | Ilmavalvonta | NS, SML, SKK 5.9.8 / 4.9.9 |
 | Restricted area (airspace) | Rajoitusalue (R-alue) | RA |
@@ -267,7 +269,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 | Medical evacuation (MEDEVAC) | Potilasevakuointi (MEDEVAC) | SuojKK, HJKK |
 | Casualty report (MIST) | AT-MIST-raportti | TEA |
 | Triage / triage card | Potilasluokittelu / luokittelukortti | TEA, KOTS |
-| Casualty collection point | Haavoittuneiden kokoamispaikka (symbol; pattern of SML *sotavankien kokoamispaikka*) | – . *Open.* PV has no single term: TO 2013 moves casualties to the *evakuointipaikka* and then to the *hoitopaikka*; SKK 2024 *evakuointi-/hoitopaikka* = Soldiers' Guide *evacuation/casualty collection point*; SKK 2026 *lääkintä-/evakuointipaikka* = *Casualty Collection/Evacuation Point* |
+| Casualty collection point | Haavoittuneiden kokoamispaikka (symbol; pattern of SML *sotavankien kokoamispaikka*) | – . Kept by owner decision 2026-12-10. PV has no single term: TO 2013 moves casualties to the *evakuointipaikka* and then to the *hoitopaikka*; SKK 2024 *evakuointi-/hoitopaikka* = Soldiers' Guide *evacuation/casualty collection point*; SKK 2026 *lääkintä-/evakuointipaikka* = *Casualty Collection/Evacuation Point* |
 | Litter / ambulatory (patient) | Paaripotilas / kävelevä | SK 4.8, TKO |
 | MEDEVAC precedence: urgent / urgent surgical / priority / routine | Kiireellinen / kiireellinen kirurginen / etusija / rutiini | – |
 
@@ -312,7 +314,7 @@ Rows marked *open* are waiting for a decision by the project owner.
 | Track number (TADIL-J) / datalink ID | Raitanumero / datalinkkitunnus | – |
 | Quick Pic | Pikakuva | – |
 | Telestration | Vapaan käden piirto | – |
-| Viewshed | Näkyvyysalue | – . *Open:* MPKK 2003 (Hyytiäinen) uses *näkemäalue* |
+| Viewshed | Näkyvyysalue | – . Kept by owner decision 2026-12-10 (general-language term; MPKK 2003 (Hyytiäinen) uses *näkemäalue*) |
 | Label (map) | Nimiö | – |
 | Chat | Chat (chat-viesti, chat-historia) | – |
 | Configuration | Määritykset | MS |

@@ -14,6 +14,9 @@ Translation files are plain UTF-8 text, one entry per line:
 Lines starting with '#' are ignored. Later files override earlier ones.
 The token {SP} is expanded to an escaped space (backslash-u0020).
 
+Keys listed in keep-en.txt (next to this script) stay in English on purpose:
+build copies their English text into values-fi, and check counts them apart.
+
 String arrays with literal (non-@string) items are translated in arrays.txt in
 the same work directory, one item per line:
     array_name[index]<TAB>Finnish value
@@ -36,6 +39,9 @@ EN = os.path.join(RES, "values", "strings.xml")
 FI = os.path.join(RES, "values-fi", "strings.xml")
 EN_ARRAYS = os.path.join(RES, "values", "arrays.xml")
 FI_ARRAYS = os.path.join(RES, "values-fi", "arrays.xml")
+# Keys kept in English on purpose. values-fi/strings.xml carries an English copy
+# of each, so Android lint does not report them as MissingTranslation.
+KEEP_EN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "keep-en.txt")
 ARRAY_KEY_RE = re.compile(r"^([A-Za-z0-9_]+)\[(\d+)\]$")
 
 STRING_RE = re.compile(r'<string name="([^"]+)"([^>]*)>(.*?)</string>', re.S)
@@ -74,13 +80,21 @@ def read_tsv(paths):
     return out
 
 
-def read_keep(work):
-    """Keys deliberately left in English (keep.txt: one key per line, # comments)."""
-    path = os.path.join(work or "", "keep.txt")
-    if not work or not os.path.exists(path):
+def read_keys(path):
+    """One key per line, # comments."""
+    if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8") as fh:
         return [l.split("#", 1)[0].strip() for l in fh if l.split("#", 1)[0].strip()]
+
+
+def read_keep(work):
+    """Keys deliberately left in English: keep-en.txt next to this script, plus
+    keep.txt in the work directory (one key per line, # comments)."""
+    keys = read_keys(KEEP_EN)
+    if work:
+        keys += [k for k in read_keys(os.path.join(work, "keep.txt")) if k not in keys]
+    return keys
 
 
 def placeholders(s):
@@ -192,6 +206,9 @@ def cmd_build(args):
         src = fh.read()
     en = load(EN)
     tr = read_tsv(sorted(glob.glob(os.path.join(args.work, "*.tsv"))))
+    for k in read_keys(KEEP_EN):
+        if k in en and k not in tr:
+            tr[k] = en[k][1]
     unknown = [k for k in tr if k not in en or 'translatable="false"' in en[k][0]]
     if unknown:
         print(f"WARNING: {len(unknown)} unknown/non-translatable keys ignored: {unknown[:10]}", file=sys.stderr)
@@ -280,7 +297,13 @@ def cmd_check(args):
         for e in problems(k, en[k][1], v):
             print(f"{k}: {e}\n   en: {en[k][1]}\n   fi: {v}"); bad += 1
     total = len(translatable(en))
-    print(f"checked {len(fi)} strings, {total - len(fi)} untranslated, {bad} problems")
+    keep = read_keys(KEEP_EN)
+    kept = sum(1 for k in keep if k in fi and k in en and fi[k][1] == en[k][1])
+    for k in keep:
+        if k not in en:
+            print(f"keep-en.txt {k}: unknown key"); bad += 1
+    print(f"checked {len(fi)} strings, {total - len(fi)} untranslated, "
+          f"{kept} kept in English (keep-en.txt), {bad} problems")
     if not args.file and os.path.exists(FI_ARRAYS):
         bad += check_built_arrays()
     sys.exit(1 if bad else 0)
